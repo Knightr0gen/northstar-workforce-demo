@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f7f4" />
+  <title>Northstar — Workforce Development</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-frame">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Northstar home">
+        <span class="brand-mark">n<span>·</span></span>
+        <span class="brand-copy"><b>northstar</b><small>CAPABILITY OS</small></span>
+      </a>
+      <div class="org-switch"><span class="org-avatar">N</span><span><b>Northstar Digital</b><small>Demo workspace</small></span><span class="chevron">⌄</span></div>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-item" data-view="programme"><span class="nav-icon">◈</span>Programmes <span class="nav-count">1</span></button>
+        <button class="nav-item" data-view="pathway"><span class="nav-icon">◎</span>Learner pathways</button>
+        <button class="nav-item" data-view="tutor"><span class="nav-icon">✳</span>AI tutor</button>
+        <button class="nav-item" data-view="sandbox"><span class="nav-icon">⌘</span>Practice sandbox</button>
+        <button class="nav-item" data-view="report"><span class="nav-icon">▤</span>Competency report</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="sparkle">✦</span><div><b>Built around outcomes</b><p>From business goals to skills people can demonstrate.</p></div></div>
+        <button class="profile-button"><span class="profile-avatar">AM</span><span><b>Alex Morgan</b><small>Learning lead</small></span><span class="chevron">···</span></button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Northstar Digital</span><span class="crumb-sep">/</span><b id="page-crumb">Overview</b></div>
+        <div class="topbar-actions"><span class="demo-pill"><i></i> CONCEPT DEMO · SAMPLE DATA</span><button class="icon-button" title="Notifications" aria-label="Notifications">♧<span class="notification-dot"></span></button><span class="top-avatar">AM</span></div>
+      </header>
+      <div id="view-root" class="page-content" tabindex="-1"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
